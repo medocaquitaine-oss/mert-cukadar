@@ -1,22 +1,22 @@
 # ============================================================
 # STEP 1: Your Identity (required)
 # ============================================================
-name: "Richard Feynman"
-title: "Professor of Physics"
-institution: "California Institute of Technology"
-email: richard@university.edu
+name: "Mert Çukadar"
+title: "PhD Researcher"
+institution: "King's College London"
+email: mert.cukadar@kcl.ac.uk
 photo: headshot.jpg  # place your photo in images/
 
 # ============================================================
 # STEP 2: Your Links (optional -- leave blank to hide an icon)
 # ============================================================
 links:
-  google_scholar: "https://scholar.google.com/citations?user=B7vSqZsAAAAJ"
-  github: "https://github.com/"
-  researchgate: "https://www.researchgate.net/"
+  google_scholar: ""
+  github: ""
+  researchgate: ""
   orcid: ""
   twitter: ""
-  linkedin: ""
+  linkedin: "https://www.linkedin.com/in/mert-cukadar/"
   cv: ""  # e.g., "papers/cv.pdf"
 
 # ============================================================
